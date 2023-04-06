@@ -1,5 +1,3 @@
-# Creation of a New Script That Finds a List of Overlapped MGEs in a Sample
-
 ## Rationale for This Change
 
 The role of the `find_overlap.py` script in the overall `telseq` pipeline is to use the list of reads retrieved from the sample to identify listed MGEs that are significantly overlapping with an ARG. The necessity of this step comes from the fact that MGE databases aren't well-curated and therefore may include ARG sequences. In comparison, the MEGARes database is constantly updated and regulated; therefore, all reference sequences in the database have been confirmed to be ARGs. 
